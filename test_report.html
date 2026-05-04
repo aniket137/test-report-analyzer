@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Report — 2026-05-04 23:37</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f9fafb; color: #111827; line-height: 1.6; }
+    .header { background: #111827; color: #fff; padding: 2rem; }
+    .header h1 { font-size: 22px; font-weight: 600; }
+    .header p { color: #9ca3af; font-size: 13px; margin-top: 4px; }
+    .container { max-width: 960px; margin: 0 auto; padding: 2rem 1.5rem; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 2rem; }
+    .stat { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 1rem; text-align: center; }
+    .stat .number { font-size: 28px; font-weight: 700; }
+    .stat .label { font-size: 12px; color: #6b7280; margin-top: 2px; }
+    h2 { font-size: 17px; font-weight: 600; margin: 2rem 0 1rem; color: #111827; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; overflow: hidden; }
+    th { background: #f3f4f6; padding: 10px 14px; text-align: left; font-size: 13px; color: #374151; font-weight: 600; }
+    td { padding: 10px 14px; font-size: 13px; border-top: 1px solid #f3f4f6; vertical-align: middle; }
+    tr:hover td { background: #f9fafb; }
+    .footer { text-align: center; font-size: 12px; color: #9ca3af; margin-top: 3rem; padding-bottom: 2rem; }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Test Execution Report</h1>
+  <p>Source: sample_data/test_results.csv &nbsp;|&nbsp; Generated: 2026-05-04 23:37</p>
+</div>
+
+<div class="container">
+
+  <div class="stats">
+    <div class="stat">
+      <div class="number">28</div>
+      <div class="label">Total Runs</div>
+    </div>
+    <div class="stat">
+      <div class="number" style="color:#22c55e;">18</div>
+      <div class="label">Passed</div>
+    </div>
+    <div class="stat">
+      <div class="number" style="color:#ef4444;">8</div>
+      <div class="label">Failed</div>
+    </div>
+    <div class="stat">
+      <div class="number" style="color:#f59e0b;">2</div>
+      <div class="label">Skipped</div>
+    </div>
+    <div class="stat">
+      <div class="number" style="color:#f59e0b;">64.3%</div>
+      <div class="label">Pass Rate</div>
+    </div>
+  </div>
+
+  <h2>📦 Module Breakdown</h2>
+  <table>
+    <thead><tr><th>Module</th><th>Total</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Pass Rate</th></tr></thead>
+    <tbody>
+        <tr>
+          <td>Annuity</td>
+          <td>14</td>
+          <td style="color:#22c55e;font-weight:600;">11</td>
+          <td style="color:#ef4444;font-weight:600;">3</td>
+          <td style="color:#f59e0b;">0</td>
+          <td style="min-width:120px;"><div style="background:#e5e7eb;border-radius:4px;height:8px;width:100%;"><div style="width:78.6%;background:#f59e0b;height:8px;border-radius:4px;"></div></div><small style="color:#6b7280;">78.6%</small></td>
+        </tr>
+        <tr>
+          <td>Auth</td>
+          <td>9</td>
+          <td style="color:#22c55e;font-weight:600;">5</td>
+          <td style="color:#ef4444;font-weight:600;">4</td>
+          <td style="color:#f59e0b;">0</td>
+          <td style="min-width:120px;"><div style="background:#e5e7eb;border-radius:4px;height:8px;width:100%;"><div style="width:55.6%;background:#f59e0b;height:8px;border-radius:4px;"></div></div><small style="color:#6b7280;">55.6%</small></td>
+        </tr>
+        <tr>
+          <td>Policy</td>
+          <td>5</td>
+          <td style="color:#22c55e;font-weight:600;">2</td>
+          <td style="color:#ef4444;font-weight:600;">1</td>
+          <td style="color:#f59e0b;">2</td>
+          <td style="min-width:120px;"><div style="background:#e5e7eb;border-radius:4px;height:8px;width:100%;"><div style="width:40.0%;background:#ef4444;height:8px;border-radius:4px;"></div></div><small style="color:#6b7280;">40.0%</small></td>
+        </tr></tbody>
+  </table>
+
+  
+        <h2>⚠️ Flaky Tests <span style="font-size:14px;font-weight:400;color:#6b7280;">(4 detected)</span></h2>
+        <table>
+          <thead><tr><th>Test Name</th><th>Passes</th><th>Failures</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Annuity surrender charge validation</td>
+              <td style="color:#22c55e;">1</td>
+              <td style="color:#ef4444;">2</td>
+            </tr>
+            <tr>
+              <td>Verify login with invalid password</td>
+              <td style="color:#22c55e;">2</td>
+              <td style="color:#ef4444;">1</td>
+            </tr>
+            <tr>
+              <td>Beneficiary update flow</td>
+              <td style="color:#22c55e;">2</td>
+              <td style="color:#ef4444;">1</td>
+            </tr>
+            <tr>
+              <td>Withdrawal limit enforcement</td>
+              <td style="color:#22c55e;">2</td>
+              <td style="color:#ef4444;">1</td>
+            </tr></tbody>
+        </table>
+  
+        <h2>❌ Failing Tests <span style="font-size:14px;font-weight:400;color:#6b7280;">(5 unique)</span></h2>
+        <table>
+          <thead><tr><th>Module</th><th>Test Name</th><th>Last Error</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Auth</td>
+              <td>Verify session timeout</td>
+              <td style="color:#ef4444;font-size:13px;">AssertionError: Session did not expire after 30 minutes</td>
+            </tr>
+            <tr>
+              <td>Annuity</td>
+              <td>Annuity surrender charge validation</td>
+              <td style="color:#ef4444;font-size:13px;">AssertionError: Expected charge 5% but got 4.8%</td>
+            </tr>
+            <tr>
+              <td>Annuity</td>
+              <td>Withdrawal limit enforcement</td>
+              <td style="color:#ef4444;font-size:13px;">TimeoutError: API did not respond within 3s</td>
+            </tr>
+            <tr>
+              <td>Auth</td>
+              <td>Verify login with invalid password</td>
+              <td style="color:#ef4444;font-size:13px;">AssertionError: Expected error message not shown</td>
+            </tr>
+            <tr>
+              <td>Policy</td>
+              <td>Beneficiary update flow</td>
+              <td style="color:#ef4444;font-size:13px;">TimeoutError: Page load exceeded 5s</td>
+            </tr></tbody>
+        </table>
+
+  <h2>🐢 Slowest Tests</h2>
+  <table>
+    <thead><tr><th>Test Name</th><th>Module</th><th>Status</th><th>Duration</th></tr></thead>
+    <tbody>
+        <tr>
+          <td>Beneficiary update flow</td>
+          <td>Policy</td>
+          <td><span style="background:#ef4444;color:#fff;padding:2px 8px;border-radius:4px;font-size:12px;font-weight:600;">FAIL</span></td>
+          <td>8.2s</td>
+        </tr>
+        <tr>
+          <td>Verify session timeout</td>
+          <td>Auth</td>
+          <td><span style="background:#ef4444;color:#fff;padding:2px 8px;border-radius:4px;font-size:12px;font-weight:600;">FAIL</span></td>
+          <td>5.3s</td>
+        </tr>
+        <tr>
+          <td>Verify session timeout</td>
+          <td>Auth</td>
+          <td><span style="background:#ef4444;color:#fff;padding:2px 8px;border-radius:4px;font-size:12px;font-weight:600;">FAIL</span></td>
+          <td>5.1s</td>
+        </tr>
+        <tr>
+          <td>Verify session timeout</td>
+          <td>Auth</td>
+          <td><span style="background:#ef4444;color:#fff;padding:2px 8px;border-radius:4px;font-size:12px;font-weight:600;">FAIL</span></td>
+          <td>5.0s</td>
+        </tr>
+        <tr>
+          <td>Withdrawal limit enforcement</td>
+          <td>Annuity</td>
+          <td><span style="background:#ef4444;color:#fff;padding:2px 8px;border-radius:4px;font-size:12px;font-weight:600;">FAIL</span></td>
+          <td>4.2s</td>
+        </tr></tbody>
+  </table>
+
+  <div class="footer">Generated by Test Report Analyzer &nbsp;·&nbsp; github.com/yourusername/test-report-analyzer</div>
+</div>
+</body>
+</html>
